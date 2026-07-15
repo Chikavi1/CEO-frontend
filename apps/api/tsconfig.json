@@ -1,0 +1,22 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "include": ["src/**/*.ts"],
+  "references": [
+    { "path": "../../packages/shared" },
+    { "path": "../../packages/planner" },
+    { "path": "../../packages/research" },
+    { "path": "../../packages/copy-agent" },
+    { "path": "../../packages/image-agent" },
+    { "path": "../../packages/layout-agent" },
+    { "path": "../../packages/qa-agent" },
+    { "path": "../../packages/exporter" },
+    { "path": "../../templates/linkedin" },
+    { "path": "../../templates/instagram" },
+    { "path": "../../templates/twitter" }
+  ]
+}

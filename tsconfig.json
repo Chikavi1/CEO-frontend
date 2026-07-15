@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2024"],
+    "strict": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "strictPropertyInitialization": true,
+    "noImplicitAny": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "exactOptionalPropertyTypes": false,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "outDir": "dist",
+    "baseUrl": ".",
+    "paths": {
+      "@creative-engine/shared": ["packages/shared/src"],
+      "@creative-engine/planner": ["packages/planner/src"],
+      "@creative-engine/research": ["packages/research/src"],
+      "@creative-engine/copy-agent": ["packages/copy-agent/src"],
+      "@creative-engine/image-agent": ["packages/image-agent/src"],
+      "@creative-engine/layout-agent": ["packages/layout-agent/src"],
+      "@creative-engine/qa-agent": ["packages/qa-agent/src"],
+      "@creative-engine/exporter": ["packages/exporter/src"]
+    }
+  },
+  "exclude": ["node_modules", "dist", "workspace", "docker"]
+}
